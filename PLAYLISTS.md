@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-11-29 20:28 UTC**.
+> Last updated **2026-11-30 08:11 UTC**.
 
-10,543 channels with a working stream, out of 31,202 indexed. 0 streams responded on the last scan.
+10,557 channels with a working stream, out of 31,209 indexed. 13,472 streams responded on the last scan.
 
 ## Main playlists
 
@@ -38,28 +38,28 @@ One playlist per country, best stream per channel.
 
 | Country | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States | 1,664 | 1,664 | `https://Missel752.github.io/iptv/playlists/country/us.m3u` |
-| 🇮🇳 India | 812 | 812 | `https://Missel752.github.io/iptv/playlists/country/in.m3u` |
+| 🇺🇸 United States | 1,665 | 1,665 | `https://Missel752.github.io/iptv/playlists/country/us.m3u` |
+| 🇮🇳 India | 814 | 814 | `https://Missel752.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 482 | 482 | `https://Missel752.github.io/iptv/playlists/country/ru.m3u` |
-| 🇩🇪 Germany | 376 | 376 | `https://Missel752.github.io/iptv/playlists/country/de.m3u` |
+| 🇩🇪 Germany | 377 | 377 | `https://Missel752.github.io/iptv/playlists/country/de.m3u` |
 | 🇮🇹 Italy | 288 | 288 | `https://Missel752.github.io/iptv/playlists/country/it.m3u` |
 | 🇧🇷 Brazil | 282 | 282 | `https://Missel752.github.io/iptv/playlists/country/br.m3u` |
 | 🇩🇴 Dominican Republic | 244 | 244 | `https://Missel752.github.io/iptv/playlists/country/do.m3u` |
-| 🇪🇸 Spain | 242 | 242 | `https://Missel752.github.io/iptv/playlists/country/es.m3u` |
+| 🇪🇸 Spain | 241 | 241 | `https://Missel752.github.io/iptv/playlists/country/es.m3u` |
 | 🇬🇧 United Kingdom | 215 | 215 | `https://Missel752.github.io/iptv/playlists/country/uk.m3u` |
 | 🇷🇴 Romania | 210 | 210 | `https://Missel752.github.io/iptv/playlists/country/ro.m3u` |
 | 🇫🇷 France | 208 | 208 | `https://Missel752.github.io/iptv/playlists/country/fr.m3u` |
+| 🇹🇷 Turkiye | 203 | 203 | `https://Missel752.github.io/iptv/playlists/country/tr.m3u` |
 | 🇨🇱 Chile | 200 | 200 | `https://Missel752.github.io/iptv/playlists/country/cl.m3u` |
-| 🇹🇷 Turkiye | 200 | 200 | `https://Missel752.github.io/iptv/playlists/country/tr.m3u` |
-| 🇦🇷 Argentina | 186 | 186 | `https://Missel752.github.io/iptv/playlists/country/ar.m3u` |
+| 🇦🇷 Argentina | 187 | 187 | `https://Missel752.github.io/iptv/playlists/country/ar.m3u` |
 | 🇵🇪 Peru | 182 | 182 | `https://Missel752.github.io/iptv/playlists/country/pe.m3u` |
 | 🇺🇦 Ukraine | 181 | 181 | `https://Missel752.github.io/iptv/playlists/country/ua.m3u` |
 | 🇲🇽 Mexico | 176 | 176 | `https://Missel752.github.io/iptv/playlists/country/mx.m3u` |
 | 🇵🇱 Poland | 174 | 174 | `https://Missel752.github.io/iptv/playlists/country/pl.m3u` |
 | 🇳🇱 Netherlands | 172 | 172 | `https://Missel752.github.io/iptv/playlists/country/nl.m3u` |
-| 🇨🇳 China | 162 | 162 | `https://Missel752.github.io/iptv/playlists/country/cn.m3u` |
+| 🇨🇳 China | 163 | 163 | `https://Missel752.github.io/iptv/playlists/country/cn.m3u` |
 | 🇸🇪 Sweden | 154 | 154 | `https://Missel752.github.io/iptv/playlists/country/se.m3u` |
-| 🇭🇺 Hungary | 148 | 148 | `https://Missel752.github.io/iptv/playlists/country/hu.m3u` |
+| 🇭🇺 Hungary | 149 | 149 | `https://Missel752.github.io/iptv/playlists/country/hu.m3u` |
 | 🇮🇩 Indonesia | 132 | 132 | `https://Missel752.github.io/iptv/playlists/country/id.m3u` |
 | 🇨🇦 Canada | 130 | 130 | `https://Missel752.github.io/iptv/playlists/country/ca.m3u` |
 | 🇨🇴 Colombia | 129 | 129 | `https://Missel752.github.io/iptv/playlists/country/co.m3u` |
@@ -92,11 +92,11 @@ One playlist per country, best stream per channel.
 | 🇸🇻 El Salvador | 38 | 38 | `https://Missel752.github.io/iptv/playlists/country/sv.m3u` |
 | 🇲🇳 Mongolia | 37 | 37 | `https://Missel752.github.io/iptv/playlists/country/mn.m3u` |
 | 🇺🇿 Uzbekistan | 34 | 34 | `https://Missel752.github.io/iptv/playlists/country/uz.m3u` |
+| 🇦🇹 Austria | 33 | 33 | `https://Missel752.github.io/iptv/playlists/country/at.m3u` |
 | 🇷🇸 Serbia | 33 | 33 | `https://Missel752.github.io/iptv/playlists/country/rs.m3u` |
-| 🇦🇹 Austria | 32 | 32 | `https://Missel752.github.io/iptv/playlists/country/at.m3u` |
-| 🇨🇭 Switzerland | 32 | 32 | `https://Missel752.github.io/iptv/playlists/country/ch.m3u` |
 | 🇱🇧 Lebanon | 31 | 31 | `https://Missel752.github.io/iptv/playlists/country/lb.m3u` |
 | 🇹🇼 Taiwan | 31 | 31 | `https://Missel752.github.io/iptv/playlists/country/tw.m3u` |
+| 🇨🇭 Switzerland | 30 | 30 | `https://Missel752.github.io/iptv/playlists/country/ch.m3u` |
 | 🇲🇰 North Macedonia | 29 | 29 | `https://Missel752.github.io/iptv/playlists/country/mk.m3u` |
 | 🇧🇩 Bangladesh | 27 | 27 | `https://Missel752.github.io/iptv/playlists/country/bd.m3u` |
 | 🇵🇷 Puerto Rico | 26 | 26 | `https://Missel752.github.io/iptv/playlists/country/pr.m3u` |
@@ -108,6 +108,7 @@ One playlist per country, best stream per channel.
 | 🇭🇷 Croatia | 24 | 24 | `https://Missel752.github.io/iptv/playlists/country/hr.m3u` |
 | 🇫🇮 Finland | 23 | 23 | `https://Missel752.github.io/iptv/playlists/country/fi.m3u` |
 | 🇦🇱 Albania | 22 | 22 | `https://Missel752.github.io/iptv/playlists/country/al.m3u` |
+| 🇱🇰 Sri Lanka | 21 | 21 | `https://Missel752.github.io/iptv/playlists/country/lk.m3u` |
 | 🇵🇸 Palestine | 21 | 21 | `https://Missel752.github.io/iptv/playlists/country/ps.m3u` |
 | 🇦🇿 Azerbaijan | 21 | 21 | `https://Missel752.github.io/iptv/playlists/country/az.m3u` |
 | 🇭🇰 Hong Kong | 21 | 21 | `https://Missel752.github.io/iptv/playlists/country/hk.m3u` |
@@ -125,7 +126,6 @@ One playlist per country, best stream per channel.
 | 🇨🇩 Democratic Republic of the Congo | 18 | 18 | `https://Missel752.github.io/iptv/playlists/country/cd.m3u` |
 | 🇯🇵 Japan | 18 | 18 | `https://Missel752.github.io/iptv/playlists/country/jp.m3u` |
 | 🇪🇬 Egypt | 17 | 17 | `https://Missel752.github.io/iptv/playlists/country/eg.m3u` |
-| 🇱🇰 Sri Lanka | 17 | 17 | `https://Missel752.github.io/iptv/playlists/country/lk.m3u` |
 | 🇧🇾 Belarus | 17 | 17 | `https://Missel752.github.io/iptv/playlists/country/by.m3u` |
 | 🇶🇦 Qatar | 16 | 16 | `https://Missel752.github.io/iptv/playlists/country/qa.m3u` |
 | 🇦🇫 Afghanistan | 16 | 16 | `https://Missel752.github.io/iptv/playlists/country/af.m3u` |
@@ -135,13 +135,13 @@ One playlist per country, best stream per channel.
 | 🇹🇯 Tajikistan | 14 | 14 | `https://Missel752.github.io/iptv/playlists/country/tj.m3u` |
 | 🇮🇪 Ireland | 14 | 14 | `https://Missel752.github.io/iptv/playlists/country/ie.m3u` |
 | 🇵🇭 Philippines | 13 | 13 | `https://Missel752.github.io/iptv/playlists/country/ph.m3u` |
+| 🇧🇯 Benin | 13 | 13 | `https://Missel752.github.io/iptv/playlists/country/bj.m3u` |
 | 🇭🇹 Haiti | 13 | 13 | `https://Missel752.github.io/iptv/playlists/country/ht.m3u` |
 | 🇰🇬 Kyrgyzstan | 12 | 12 | `https://Missel752.github.io/iptv/playlists/country/kg.m3u` |
-| 🇧🇯 Benin | 12 | 12 | `https://Missel752.github.io/iptv/playlists/country/bj.m3u` |
+| 🇬🇭 Ghana | 12 | 12 | `https://Missel752.github.io/iptv/playlists/country/gh.m3u` |
 | 🇱🇺 Luxembourg | 12 | 12 | `https://Missel752.github.io/iptv/playlists/country/lu.m3u` |
 | 🇱🇻 Latvia | 12 | 12 | `https://Missel752.github.io/iptv/playlists/country/lv.m3u` |
 | 🇹🇬 Togo | 11 | 11 | `https://Missel752.github.io/iptv/playlists/country/tg.m3u` |
-| 🇬🇭 Ghana | 11 | 11 | `https://Missel752.github.io/iptv/playlists/country/gh.m3u` |
 | 🇦🇼 Aruba | 11 | 11 | `https://Missel752.github.io/iptv/playlists/country/aw.m3u` |
 | 🇰🇼 Kuwait | 11 | 11 | `https://Missel752.github.io/iptv/playlists/country/kw.m3u` |
 | 🇩🇰 Denmark | 11 | 11 | `https://Missel752.github.io/iptv/playlists/country/dk.m3u` |
@@ -231,21 +231,21 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,559 | 2,559 | `https://Missel752.github.io/iptv/playlists/category/general.m3u` |
-| News | 1,030 | 1,030 | `https://Missel752.github.io/iptv/playlists/category/news.m3u` |
-| Entertainment | 837 | 837 | `https://Missel752.github.io/iptv/playlists/category/entertainment.m3u` |
-| Religious | 787 | 787 | `https://Missel752.github.io/iptv/playlists/category/religious.m3u` |
+| General | 2,564 | 2,564 | `https://Missel752.github.io/iptv/playlists/category/general.m3u` |
+| News | 1,031 | 1,031 | `https://Missel752.github.io/iptv/playlists/category/news.m3u` |
+| Entertainment | 841 | 841 | `https://Missel752.github.io/iptv/playlists/category/entertainment.m3u` |
+| Religious | 788 | 788 | `https://Missel752.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 763 | 763 | `https://Missel752.github.io/iptv/playlists/category/music.m3u` |
 | Movies | 639 | 639 | `https://Missel752.github.io/iptv/playlists/category/movies.m3u` |
-| Sports | 460 | 460 | `https://Missel752.github.io/iptv/playlists/category/sports.m3u` |
+| Sports | 463 | 463 | `https://Missel752.github.io/iptv/playlists/category/sports.m3u` |
 | Kids | 392 | 392 | `https://Missel752.github.io/iptv/playlists/category/kids.m3u` |
 | Series | 391 | 391 | `https://Missel752.github.io/iptv/playlists/category/series.m3u` |
-| Documentary | 222 | 222 | `https://Missel752.github.io/iptv/playlists/category/documentary.m3u` |
+| Documentary | 221 | 221 | `https://Missel752.github.io/iptv/playlists/category/documentary.m3u` |
 | Education | 196 | 196 | `https://Missel752.github.io/iptv/playlists/category/education.m3u` |
 | Culture | 190 | 190 | `https://Missel752.github.io/iptv/playlists/category/culture.m3u` |
 | Legislative | 177 | 177 | `https://Missel752.github.io/iptv/playlists/category/legislative.m3u` |
 | Comedy | 152 | 152 | `https://Missel752.github.io/iptv/playlists/category/comedy.m3u` |
-| Lifestyle | 149 | 149 | `https://Missel752.github.io/iptv/playlists/category/lifestyle.m3u` |
+| Lifestyle | 150 | 150 | `https://Missel752.github.io/iptv/playlists/category/lifestyle.m3u` |
 | Animation | 119 | 119 | `https://Missel752.github.io/iptv/playlists/category/animation.m3u` |
 | Shop | 80 | 80 | `https://Missel752.github.io/iptv/playlists/category/shop.m3u` |
 | Classic | 76 | 76 | `https://Missel752.github.io/iptv/playlists/category/classic.m3u` |
@@ -255,7 +255,7 @@ One playlist per category — news, sports, movies, music and so on.
 | Cooking | 56 | 56 | `https://Missel752.github.io/iptv/playlists/category/cooking.m3u` |
 | Family | 49 | 49 | `https://Missel752.github.io/iptv/playlists/category/family.m3u` |
 | Public | 35 | 35 | `https://Missel752.github.io/iptv/playlists/category/public.m3u` |
-| Auto | 32 | 32 | `https://Missel752.github.io/iptv/playlists/category/auto.m3u` |
+| Auto | 31 | 31 | `https://Missel752.github.io/iptv/playlists/category/auto.m3u` |
 | Science | 23 | 23 | `https://Missel752.github.io/iptv/playlists/category/science.m3u` |
 | Weather | 17 | 17 | `https://Missel752.github.io/iptv/playlists/category/weather.m3u` |
 | Relax | 11 | 11 | `https://Missel752.github.io/iptv/playlists/category/relax.m3u` |
@@ -273,23 +273,23 @@ One playlist per broadcast language.
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
 | English | 2,562 | 2,562 | `https://Missel752.github.io/iptv/playlists/language/eng.m3u` |
-| Spanish | 2,376 | 2,376 | `https://Missel752.github.io/iptv/playlists/language/spa.m3u` |
+| Spanish | 2,377 | 2,377 | `https://Missel752.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 614 | 614 | `https://Missel752.github.io/iptv/playlists/language/rus.m3u` |
 | Portuguese | 514 | 514 | `https://Missel752.github.io/iptv/playlists/language/por.m3u` |
-| French | 488 | 488 | `https://Missel752.github.io/iptv/playlists/language/fra.m3u` |
-| Arabic | 351 | 351 | `https://Missel752.github.io/iptv/playlists/language/ara.m3u` |
+| French | 489 | 489 | `https://Missel752.github.io/iptv/playlists/language/fra.m3u` |
+| Arabic | 352 | 352 | `https://Missel752.github.io/iptv/playlists/language/ara.m3u` |
 | Italian | 349 | 349 | `https://Missel752.github.io/iptv/playlists/language/ita.m3u` |
 | Hindi | 340 | 340 | `https://Missel752.github.io/iptv/playlists/language/hin.m3u` |
-| German | 323 | 323 | `https://Missel752.github.io/iptv/playlists/language/deu.m3u` |
+| German | 324 | 324 | `https://Missel752.github.io/iptv/playlists/language/deu.m3u` |
 | Romanian | 244 | 244 | `https://Missel752.github.io/iptv/playlists/language/ron.m3u` |
-| Chinese | 230 | 230 | `https://Missel752.github.io/iptv/playlists/language/zho.m3u` |
+| Chinese | 231 | 231 | `https://Missel752.github.io/iptv/playlists/language/zho.m3u` |
 | Dutch | 205 | 205 | `https://Missel752.github.io/iptv/playlists/language/nld.m3u` |
 | Persian | 205 | 205 | `https://Missel752.github.io/iptv/playlists/language/fas.m3u` |
-| Turkish | 193 | 193 | `https://Missel752.github.io/iptv/playlists/language/tur.m3u` |
+| Turkish | 195 | 195 | `https://Missel752.github.io/iptv/playlists/language/tur.m3u` |
 | Ukrainian | 181 | 181 | `https://Missel752.github.io/iptv/playlists/language/ukr.m3u` |
 | Polish | 177 | 177 | `https://Missel752.github.io/iptv/playlists/language/pol.m3u` |
-| Hungarian | 168 | 168 | `https://Missel752.github.io/iptv/playlists/language/hun.m3u` |
-| Indonesian | 139 | 139 | `https://Missel752.github.io/iptv/playlists/language/ind.m3u` |
+| Hungarian | 169 | 169 | `https://Missel752.github.io/iptv/playlists/language/hun.m3u` |
+| Indonesian | 141 | 141 | `https://Missel752.github.io/iptv/playlists/language/ind.m3u` |
 | Vietnamese | 120 | 120 | `https://Missel752.github.io/iptv/playlists/language/vie.m3u` |
 | Danish | 119 | 119 | `https://Missel752.github.io/iptv/playlists/language/dan.m3u` |
 | Tamil | 108 | 108 | `https://Missel752.github.io/iptv/playlists/language/tam.m3u` |
@@ -297,8 +297,8 @@ One playlist per broadcast language.
 | Bengali | 97 | 97 | `https://Missel752.github.io/iptv/playlists/language/ben.m3u` |
 | Greek | 93 | 93 | `https://Missel752.github.io/iptv/playlists/language/ell.m3u` |
 | Bulgarian | 91 | 91 | `https://Missel752.github.io/iptv/playlists/language/bul.m3u` |
+| Malayalam | 88 | 88 | `https://Missel752.github.io/iptv/playlists/language/mal.m3u` |
 | Czech | 88 | 88 | `https://Missel752.github.io/iptv/playlists/language/ces.m3u` |
-| Malayalam | 86 | 86 | `https://Missel752.github.io/iptv/playlists/language/mal.m3u` |
 | Urdu | 86 | 86 | `https://Missel752.github.io/iptv/playlists/language/urd.m3u` |
 | Norwegian | 85 | 85 | `https://Missel752.github.io/iptv/playlists/language/nor.m3u` |
 | Korean | 81 | 81 | `https://Missel752.github.io/iptv/playlists/language/kor.m3u` |
@@ -335,6 +335,7 @@ One playlist per broadcast language.
 | Latvian | 16 | 16 | `https://Missel752.github.io/iptv/playlists/language/lav.m3u` |
 | Tajik | 15 | 15 | `https://Missel752.github.io/iptv/playlists/language/tgk.m3u` |
 | cze | 15 | 15 | `https://Missel752.github.io/iptv/playlists/language/cze.m3u` |
+| Sinhala | 14 | 14 | `https://Missel752.github.io/iptv/playlists/language/sin.m3u` |
 | Haitian | 14 | 14 | `https://Missel752.github.io/iptv/playlists/language/hat.m3u` |
 | Georgian | 13 | 13 | `https://Missel752.github.io/iptv/playlists/language/kat.m3u` |
 | Dari (Parsi) | 13 | 13 | `https://Missel752.github.io/iptv/playlists/language/prd.m3u` |
@@ -346,7 +347,6 @@ One playlist per broadcast language.
 | Malay | 11 | 11 | `https://Missel752.github.io/iptv/playlists/language/msa.m3u` |
 | Yue Chinese | 11 | 11 | `https://Missel752.github.io/iptv/playlists/language/yue.m3u` |
 | Bhojpuri | 11 | 11 | `https://Missel752.github.io/iptv/playlists/language/bho.m3u` |
-| Sinhala | 10 | 10 | `https://Missel752.github.io/iptv/playlists/language/sin.m3u` |
 | Somali | 10 | 10 | `https://Missel752.github.io/iptv/playlists/language/som.m3u` |
 | Tagalog | 10 | 10 | `https://Missel752.github.io/iptv/playlists/language/tgl.m3u` |
 | Estonian | 10 | 10 | `https://Missel752.github.io/iptv/playlists/language/est.m3u` |
@@ -378,6 +378,7 @@ One playlist per broadcast language.
 | Makasar | 3 | 3 | `https://Missel752.github.io/iptv/playlists/language/mak.m3u` |
 | Maori | 3 | 3 | `https://Missel752.github.io/iptv/playlists/language/mri.m3u` |
 | Gaelic | 2 | 2 | `https://Missel752.github.io/iptv/playlists/language/gla.m3u` |
+| ger | 2 | 2 | `https://Missel752.github.io/iptv/playlists/language/ger.m3u` |
 | Konkani (macrolanguage) | 2 | 2 | `https://Missel752.github.io/iptv/playlists/language/kok.m3u` |
 | Fon | 2 | 2 | `https://Missel752.github.io/iptv/playlists/language/fon.m3u` |
 | Odia | 2 | 2 | `https://Missel752.github.io/iptv/playlists/language/ory.m3u` |
@@ -405,7 +406,6 @@ One playlist per broadcast language.
 | arm | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/arm.m3u` |
 | Khorasani Turkish | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/kmz.m3u` |
 | Huizhou Chinese | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/czh.m3u` |
-| ger | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/ger.m3u` |
 | dut | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/dut.m3u` |
 | Chinook jargon | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/chn.m3u` |
 | Ahom | 1 | 1 | `https://Missel752.github.io/iptv/playlists/language/aho.m3u` |
